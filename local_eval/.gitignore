@@ -1,0 +1,6 @@
+# cloned benchmark repositories and embedding caches (large, reproducible)
+data/
+cache/
+# API keys
+.env
+__pycache__/

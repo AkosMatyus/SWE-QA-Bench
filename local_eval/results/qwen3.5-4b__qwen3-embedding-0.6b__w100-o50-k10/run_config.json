@@ -1,0 +1,124 @@
+{
+  "embedding_model": "qwen3-embedding:0.6b",
+  "llm_model": "qwen3.5:4b",
+  "model_digests": {
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "qwen3.5:4b": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "repo_commits": {
+    "requests": "46e939b5525d9c72b677340985582b04b128478a",
+    "flask": "85c5d93cbd049c4bd0679c36fd1ddcae8c37b642",
+    "astropy": "0a041d38fbd0014298d4cf340d9f891c4522093f",
+    "conan": "52f43d98fe44ab92d01317110488d0670c3e9e64",
+    "django": "14fc2e97036fc9d7acb55ada4f16f1aa3bdc5ec7",
+    "matplotlib": "a5e1f6086e92d5cc0a23f85685d03d85b89a8395",
+    "pylint": "44740e5e5cdd2b80321a4f0ed4254213d058b9f6",
+    "pytest": "5989efe3efec31a9d14f550d89903b6311dfc828",
+    "reflex": "fe0f946dc0c240c6c1e513318c21db407e191c78",
+    "scikit-learn": "adb1ae76d798e822984d4e312c90c6ca8f01a3df",
+    "sphinx": "6c9e3209c4ebc81c7c09f6a30eeaa4651f32f461",
+    "sqlfluff": "db9801b7eb7fd014e765117f63ee1b0675fa9f87",
+    "streamlink": "ab1f36560005253ca6a290a614730bf18a29a7f9",
+    "sympy": "3c817ed8ab551d71e36907ce869afe5e4ca789ff",
+    "xarray": "40119bf35c53fc222934894d842cfc07b2e264bf"
+  },
+  "settings": {
+    "BASE_DIR": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench\\local_eval",
+    "BENCHMARK_DIR": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench\\Benchmark",
+    "CACHE_DIR": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench\\local_eval\\cache",
+    "CHUNK_LINES": 100,
+    "CHUNK_OVERLAP_LINES": 50,
+    "CSV_DECIMAL_COMMA": true,
+    "CSV_DELIMITER": ";",
+    "CSV_INCLUDE_TEXTS": true,
+    "EMBEDDING_MODELS": [
+      "qwen3-embedding:0.6b"
+    ],
+    "EMBED_BATCH_SIZE": 16,
+    "EMBED_NUM_CTX": 8192,
+    "EMBED_PREFIXES": {
+      "qwen3-embedding": {
+        "query": "Instruct: Given a question about a software repository, retrieve the source code that answers it\nQuery:",
+        "document": ""
+      },
+      "nomic-embed-text": {
+        "query": "search_query: ",
+        "document": "search_document: "
+      },
+      "embeddinggemma": {
+        "query": "task: code retrieval | query: ",
+        "document": "title: none | text: "
+      }
+    },
+    "EMBED_TEXT_WITH_PATH": false,
+    "EXCLUDE_DIRS": [
+      ".git",
+      "__pycache__",
+      ".tox",
+      ".venv",
+      "venv",
+      "node_modules",
+      "build",
+      "dist"
+    ],
+    "FILE_EXTENSIONS": [
+      ".py"
+    ],
+    "JUDGE_ANSWER_FIELD": "answer",
+    "JUDGE_API_KEY_ENV": "ANTHROPIC_API_KEY",
+    "JUDGE_BASE_URL": null,
+    "JUDGE_MAX_OUTPUT_TOKENS": 400,
+    "JUDGE_MAX_WORKERS": 1,
+    "JUDGE_MODEL": "gemma4:12b",
+    "JUDGE_NUM_CTX": 16384,
+    "JUDGE_PROVIDER": "ollama",
+    "JUDGE_RUNS": 5,
+    "JUDGE_TEMPERATURE": null,
+    "LLM_FORCE_JSON": true,
+    "LLM_MAX_OUTPUT_TOKENS": 4096,
+    "LLM_MODELS": [
+      "qwen3.5:4b"
+    ],
+    "LLM_NUM_CTX": 32768,
+    "LLM_SEED": 42,
+    "LLM_TEMPERATURE": 0.0,
+    "LLM_THINK": false,
+    "MAX_FILE_BYTES": 1000000,
+    "MAX_QUESTIONS_PER_REPO": null,
+    "OLLAMA_BASE_URL": "http://127.0.0.1:11434",
+    "OLLAMA_KEEP_ALIVE": "30m",
+    "OLLAMA_TIMEOUT_SECONDS": 900,
+    "PROMPT_MAX_CODE_CHARS": 90000,
+    "REPOS": [
+      "requests",
+      "flask",
+      "astropy",
+      "conan",
+      "django",
+      "matplotlib",
+      "pylint",
+      "pytest",
+      "reflex",
+      "scikit-learn",
+      "sphinx",
+      "sqlfluff",
+      "streamlink",
+      "sympy",
+      "xarray"
+    ],
+    "REPOS_DIR": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench\\local_eval\\data\\repos",
+    "REPO_COMMIT_FILE": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench\\repo_commit.txt",
+    "REPO_ROOT": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench",
+    "RESULTS_DIR": "C:\\Users\\Ákos\\Desktop\\SWE-QA-Bench\\local_eval\\results",
+    "RUN_TAG": "",
+    "STEPS": [
+      "repos",
+      "index",
+      "answer",
+      "judge",
+      "report"
+    ],
+    "TOP_K": 10
+  },
+  "updated": "2026-11-14T13:33:12"
+}

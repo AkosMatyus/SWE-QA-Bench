@@ -1,0 +1,8 @@
+# Local SWE-QA evaluation (Python 3.10+)
+numpy
+requests
+tqdm
+python-dotenv
+# judge providers (only the one you use is imported)
+anthropic
+openai
